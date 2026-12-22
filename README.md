@@ -36,7 +36,5 @@ cd rattlecompiler/compiler && sha256sum --ignore-missing -c SHA256SUMS
 
 ## License
 
-The files in `compiler/` are Rattle: Apache License 2.0, Copyright 2026 Anthropic PBC. See `compiler/LICENSE` and
+Apache License 2.0, see `LICENSE`. The files in `compiler/` are Rattle, Copyright 2026 Anthropic PBC: see
 `compiler/NOTICE`. `compiler/rattle-licenses.tar.gz` has the license and notice files of the third-party code in it.
-
-The MIT license at the top of this repository covers only this README.
